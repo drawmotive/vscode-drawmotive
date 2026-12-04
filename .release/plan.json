@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "releaseVersion": "0.3.5",
+  "releaseVersion": "0.3.6",
   "channel": "stable",
   "name": "vscode-drawmotive",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "dependencies": {
-    "@drawmotive/editor": "0.3.5",
-    "@drawmotive/editor-ui": "0.3.5"
+    "@drawmotive/editor": "0.3.6",
+    "@drawmotive/editor-ui": "0.3.6"
   },
   "native": false,
   "publishable": true

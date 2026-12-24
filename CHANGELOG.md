@@ -4,6 +4,10 @@ All notable changes to the DrawMotive extension will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.3.7]
+
+- Bundle Editor and Editor UI 0.3.7 for `.draw.png` files. The drawing engine now avoids repeated work when routing connections and measuring labels.
+
 ## [0.3.5]
 
 - Host the public Editor and Editor UI in the drawing editor for `.draw.png` files.
